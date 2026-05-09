@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean 咖啡店</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Brew & Bean</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">首页</a></li>
+            <li><a href="#menu">菜单</a></li>
+            <li><a href="#about">关于</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content glass-card">
+                <h1>欢迎来到 Brew & Bean</h1>
+                <p>品味生活的每一刻</p>
+                <button class="cta-button">探索菜单</button>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <h2 class="section-title">我们的菜单</h2>
+
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">全部</button>
+                <button class="filter-btn" data-category="coffee">咖啡</button>
+                <button class="filter-btn" data-category="tea">茶饮</button>
+                <button class="filter-btn" data-category="dessert">甜点</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item glass-card" data-category="coffee">
+                    <div class="item-image">☕</div>
+                    <h3>经典美式</h3>
+                    <p>香醇浓郁，唤醒每一天</p>
+                    <div class="item-footer">
+                        <span class="price">¥28</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="coffee">
+                    <div class="item-image">☕</div>
+                    <h3>拿铁</h3>
+                    <p>丝滑奶泡，温柔醇厚</p>
+                    <div class="item-footer">
+                        <span class="price">¥32</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="coffee">
+                    <div class="item-image">☕</div>
+                    <h3>卡布奇诺</h3>
+                    <p>经典意式，层次分明</p>
+                    <div class="item-footer">
+                        <span class="price">¥35</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="tea">
+                    <div class="item-image">🍵</div>
+                    <h3>抹茶拿铁</h3>
+                    <p>日式抹茶，清新回甘</p>
+                    <div class="item-footer">
+                        <span class="price">¥36</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="tea">
+                    <div class="item-image">🍵</div>
+                    <h3>伯爵红茶</h3>
+                    <p>佛手柑香，优雅迷人</p>
+                    <div class="item-footer">
+                        <span class="price">¥26</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="dessert">
+                    <div class="item-image">🍰</div>
+                    <h3>提拉米苏</h3>
+                    <p>意式经典，层次丰富</p>
+                    <div class="item-footer">
+                        <span class="price">¥42</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="dessert">
+                    <div class="item-image">🧁</div>
+                    <h3>巧克力熔岩</h3>
+                    <p>外酥内软，浓郁诱人</p>
+                    <div class="item-footer">
+                        <span class="price">¥38</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-item glass-card" data-category="coffee">
+                    <div class="item-image">☕</div>
+                    <h3>摩卡</h3>
+                    <p>咖啡与巧克力的完美邂逅</p>
+                    <div class="item-footer">
+                        <span class="price">¥38</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-card glass-card">
+                <h2>关于我们</h2>
+                <p>Brew & Bean 创立于2020年，致力于为每一位顾客提供最优质的咖啡体验。我们精选全球优质咖啡豆，用心烘焙，只为那一杯完美的咖啡。</p>
+                <p>在这里，每一杯咖啡都有它的故事。</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-card glass-card">
+                <h2>联系我们</h2>
+                <div class="contact-info">
+                    <p><strong>地址：</strong>上海市静安区南京西路1000号</p>
+                    <p><strong>电话：</strong>021-8888-9999</p>
+                    <p><strong>营业时间：</strong>08:00 - 22:00</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon">微信</a>
+                    <a href="#" class="social-icon">微博</a>
+                    <a href="#" class="social-icon">小红书</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Brew & Bean Coffee Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
